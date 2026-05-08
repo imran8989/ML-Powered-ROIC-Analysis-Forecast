@@ -12,7 +12,7 @@ Stages
 3. Feature Eng.    - ROIC Tree: NOPAT, Invested Capital, ROIC, decomposition
 4. Sector Z-Scores - within-sector, within-year normalisation
 5. KIBOR & Spread  - merge macro data, compute Economic Spread, shift targets
-6. Export          - save ml_dataset.csv and model_ready_data.csv
+6. Export          - save ml_dataset.csv and model_ready_data(clean).csv
 
 Data: SBP Balance Sheet Analysis of Non-Financial Companies (2014-2023)
 """
@@ -28,10 +28,10 @@ warnings.filterwarnings("ignore", category=UserWarning)
 # CONFIGURATION
 # ==============================================================================
 
-INPUT_FILE = "2005-23.xlsx"
+INPUT_FILE = "(Original Dataset)SBP companies data2005-23.xlsx"
 SHEET_NAME = "2014-23"
 OUTPUT_FULL = "ml_dataset.csv"
-OUTPUT_READY = "model_ready_data.csv"
+OUTPUT_READY = "model_ready_data(clean).csv"
 
 YEAR_COLS = [str(y) for y in range(2014, 2024)]  # '2014' .. '2023'
 

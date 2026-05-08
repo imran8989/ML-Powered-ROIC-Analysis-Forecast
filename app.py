@@ -168,7 +168,7 @@ def load_data():
     predictions = pd.read_csv("predictions.csv")
     shap_data = pd.read_csv("shap_explanations.csv")
     walk_forward = pd.read_csv("walk_forward_results.csv")
-    model_ready = pd.read_csv("model_ready_data.csv")
+    model_ready = pd.read_csv("model_ready_data(clean).csv")
     ml_full = pd.read_csv("ml_dataset.csv")
     forecasts_2024 = pd.read_csv("forecasts_2024.csv")
     return predictions, shap_data, walk_forward, model_ready, ml_full, forecasts_2024

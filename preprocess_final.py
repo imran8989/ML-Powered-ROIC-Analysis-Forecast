@@ -1,9 +1,9 @@
 import pandas as pd
 
 # ─── Paths ────────────────────────────────────────────────────────────────────
-ML_DATASET_PATH  = r"d:\Pros\Imran\ml_dataset.csv"
-MACRO_DATA_PATH  = r"d:\Pros\Imran\macro_data.csv"
-OUTPUT_PATH      = r"d:\Pros\Imran\model_ready_data.csv"
+ML_DATASET_PATH  = "ml_dataset.csv"
+MACRO_DATA_PATH  = "macro_data.csv"
+OUTPUT_PATH      = "model_ready_data(clean).csv"
 
 # ─── Step 1: Load ml_dataset and drop empty placeholder columns ───────────────
 print("Step 1: Loading ml_dataset.csv and dropping placeholder columns...")
@@ -54,10 +54,10 @@ print(f"  -> Rows dropped       : {len(df) - len(df_clean)}")
 years_remaining = df_clean["Year"].unique()
 print(f"  -> Years remaining    : {sorted(years_remaining)}")
 
-# ─── Step 6: Export to model_ready_data.csv ───────────────────────────────────
+# ─── Step 6: Export to model_ready_data(clean).csv ───────────────────────────────────
 print(f"\nStep 6: Saving to {OUTPUT_PATH}...")
 df_clean.to_csv(OUTPUT_PATH, index=False)
 
-print(f"\n✅ Done! model_ready_data.csv saved.")
+print(f"\n✅ Done! model_ready_data(clean).csv saved.")
 print(f"   Final dataset shape : {df_clean.shape}")
 print(f"   Final columns       : {list(df_clean.columns)}")

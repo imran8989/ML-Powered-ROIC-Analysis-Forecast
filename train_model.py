@@ -27,7 +27,7 @@ warnings.filterwarnings("ignore")
 # CONFIGURATION
 # ==============================================================================
 
-DATA_PATH = "model_ready_data.csv"
+DATA_PATH = "model_ready_data(clean).csv"
 
 FEATURES = [
     "NOPAT_Margin",
